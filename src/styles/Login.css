@@ -1,0 +1,222 @@
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #34495e;
+    --accent-color: #3498db;
+    --text-color: #333333;
+    --light-text: #ecf0f1;
+    --button-bg: #e74c3c;
+    --button-hover-bg: #c0392b;
+    --background-gradient: -webkit-linear-gradient(20deg, #8ea8c3, #2be3e9);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+html {
+    font-size: 55%; /* Smaller font base (1rem = 8.8px) */
+}
+
+body {
+    background: var(--background-gradient);
+    color: var(--text-color);
+    font-size: 1.4rem; /* Smaller base font size */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 70%;
+    max-width: 900px;
+    height: 450px;
+}
+
+.login-container, .info-container {
+    padding: 1.5rem;
+    flex: 1;
+}
+
+.login-container {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-container h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-container label {
+    margin-bottom: 0.5rem;
+    font-size: 1.4rem;
+}
+
+.login-container input {
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--secondary-color);
+    border-radius: 5px;
+    font-size: 1.4rem;
+}
+
+.login-container button {
+    background-color: var(--button-bg);
+    color: var(--light-text);
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.4rem;
+    transition: background-color 0.3s ease;
+}
+
+.login-container button:hover {
+    background-color: var(--button-hover-bg);
+}
+
+.google-btn {
+    background-color: #fff;
+    color: var(--text-color);
+    padding: 0.8rem;
+    border: 1px solid var(--text-color);
+    border-radius: 5px;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.google-btn img {
+    width: 18px;
+    margin-right: 0.8rem;
+}
+
+.divider {
+    text-align: center;
+    margin: 1.5rem 0;
+    font-size: 1.2rem;
+    color: var(--light-text);
+}
+
+.info-container {
+    background-color: var(--secondary-color);
+    color: var(--light-text);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.info-container h2 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.info-container p {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.info-container img {
+    width: 75%;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+}
+
+.goal-info h3 {
+    font-size: 2.7rem;
+    margin-bottom: 1rem;
+}
+
+.goal-info p {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.goal-info button {
+    background-color: var(--button-bg);
+    color: var(--light-text);
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.4rem;
+    transition: background-color 0.3s ease;
+}
+
+.goal-info button:hover {
+    background-color: var(--button-hover-bg);
+}
+
+/* Mobile devices (up to 768px) */
+@media (max-width: 768px) {
+    html {
+        font-size: 50%; /* Smaller base font size on mobile */
+    }
+
+    .container {
+        flex-direction: column; /* Stack containers vertically */
+        width: 90%;
+        height: auto; /* Allow flexible height */
+    }
+
+    .login-container, .info-container {
+        padding: 2rem;
+    }
+
+    .login-container h2, .info-container h2 {
+        font-size: 3rem; /* Reduce heading size */
+    }
+
+    .info-container p {
+        font-size: 2rem; /* Adjust text size */
+    }
+
+    .info-container img {
+        width: 100%; /* Full width image on mobile */
+    }
+}
+
+/* Extra small devices (up to 480px) */
+@media (max-width: 480px) {
+    html {
+        font-size: 45%; /* Further reduce base font size */
+    }
+
+    .login-container h2, .info-container h2 {
+        font-size: 2.5rem; /* Smaller heading on small devices */
+    }
+
+    .login-container input, .login-container button, .goal-info button {
+        font-size: 1.2rem; /* Smaller input and button text */
+    }
+
+    .info-container p {
+        font-size: 1.8rem; /* Further adjust text size */
+    }
+
+    .goal-info h3 {
+        font-size: 2.2rem;
+    }
+}
